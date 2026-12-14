@@ -16,10 +16,9 @@ export const rssAlternate = {
 
 export const siteTitle = "Nisarg Gandhi | Full Stack Developer";
 
-// The experience page is served from its own subdomain (see middleware.ts)
-export const workUrl = "https://work.nisarg-gandhi.com";
-export const workHost = new URL(workUrl).host;
+// The experience page lives on the main site at /work
+export const workPath = "/work";
+export const workUrl = `${siteUrl}${workPath}`;
 
-// Link to the work site's home: its own domain in production, /work elsewhere
-export const workHref =
-  process.env.VERCEL_ENV === "production" ? workUrl : "/work";
+// Former home of the experience page; middleware.ts redirects it to /work
+export const legacyWorkHost = "work.nisarg-gandhi.com";

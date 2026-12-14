@@ -57,7 +57,7 @@ export default async function Home() {
             {profile.location}.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
-            <PrimaryButton href="#about">About me</PrimaryButton>
+            <PrimaryButton href="/work">View my work</PrimaryButton>
             <SecondaryButton href="/blog">Read my articles</SecondaryButton>
           </div>
 

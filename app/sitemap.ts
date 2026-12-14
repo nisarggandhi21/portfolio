@@ -1,23 +1,8 @@
 import type { MetadataRoute } from "next";
-import { headers } from "next/headers";
-
 import { getAllPosts } from "@/lib/blog";
-import { siteUrl, workHost, workUrl } from "@/lib/site";
+import { siteUrl, workUrl } from "@/lib/site";
 
-// Each site lists only its own pages
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const host = (await headers()).get("host")?.split(":")[0];
-  if (host === workHost) {
-    return [
-      {
-        url: workUrl,
-        lastModified: new Date(),
-        changeFrequency: "monthly",
-        priority: 1,
-      },
-    ];
-  }
-
+export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
 
   return [
@@ -26,6 +11,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 1,
+    },
+    {
+      url: workUrl,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.9,
     },
     ...(posts.length > 0
       ? [

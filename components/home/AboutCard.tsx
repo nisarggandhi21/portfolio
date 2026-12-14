@@ -15,8 +15,7 @@ const AboutCard = ({ codingHours }: { codingHours: number | null }) => {
       ? [
           {
             label: "Currently",
-            // The main site doesn't name the current employer
-            value: currentJob.role,
+            value: `${currentJob.role} at ${currentJob.company}`,
           },
         ]
       : []),

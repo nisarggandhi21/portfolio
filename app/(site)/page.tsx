@@ -8,7 +8,7 @@ import FindMe from "@/components/home/FindMe";
 import SectionHeader from "@/components/SectionHeader";
 import { Label, PrimaryButton, SecondaryButton } from "@/components/ui";
 import JsonLd from "@/components/JsonLd";
-import { profile } from "@/data";
+import { profile, workExperience } from "@/data";
 import { getAllPosts } from "@/lib/blog";
 import { experienceYears } from "@/lib/experience";
 import { personSchema, siteDescription } from "@/lib/seo";
@@ -21,6 +21,8 @@ export const revalidate = 3600;
 export default async function Home() {
   const posts = getAllPosts();
   const codingHours = await getCodingHours();
+
+  const currentJob = workExperience.find((job) => !job.end);
 
   return (
     <>
@@ -41,9 +43,10 @@ export default async function Home() {
       {/* Hero */}
       <Container className="grid grid-cols-1 gap-14 pt-16 sm:pt-24 lg:grid-cols-[1.1fr_1fr] lg:gap-16 lg:pt-32">
         <div className="min-w-0">
-          {/* The main site doesn't name the current employer */}
           <Label dash>
-            Portfolio · {profile.availability || profile.location}
+            Portfolio ·{" "}
+            {profile.availability ||
+              (currentJob ? `Now at ${currentJob.company}` : profile.location)}
           </Label>
           <h1 className="mt-8 font-serif text-[3.2rem] leading-[0.98] tracking-tight text-ink sm:text-7xl lg:text-[4.6rem]">
             I&apos;m {profile.name},
@@ -53,7 +56,8 @@ export default async function Home() {
           </h1>
           <p className="mt-8 max-w-xl text-xl leading-relaxed text-muted">
             {experienceYears()} building scalable web applications and
-            microservices with React.js, Next.js and Node.js. Based in{" "}
+            microservices with React.js, Next.js and Node.js
+            {currentJob ? `, now at ${currentJob.company}` : ""}. Based in{" "}
             {profile.location}.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">

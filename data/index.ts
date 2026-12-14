@@ -22,42 +22,32 @@ export type Experience = {
 export const workExperience: Experience[] = [
   {
     id: 4,
-    company: "Sugar Cosmetics",
-    logo: "/logos/sugar-cosmetics.png",
+    company: "Vellvette Lifestyle",
     role: "Full Stack Developer",
     start: "2026-06",
     location: "Mumbai, India",
     projects: [
       {
-        name: "AI & Customer Features",
-        stack: [
-          "React.js",
-          "MediaPipe",
-          "RAG",
-          "LangChain",
-          "Claude",
-          "pgvector",
-        ],
+        name: "AI Products",
+        stack: ["LangChain", "Claude", "AWS Bedrock", "MySQL"],
         points: [
-          "Engineered a virtual try-on feature with React.js and Google MediaPipe (**478-point** face mesh), letting shoppers upload a selfie and preview Sugar Cosmetics products on their face, with two-pass face detection for precise lip overlays and product recommendations.",
-          "Built an internal AI chat assistant using RAG (Retrieval-Augmented Generation) with LangChain, Claude and pgvector, integrating **3 internal data sources** to answer **~100 product and support queries per day** from internal teams.",
+          "Built an NL-to-SQL AI assistant with LangChain and Claude that answers business questions across **7 domains**, with a SQL guard enforcing read-only queries.",
+          "Built an AI customer-support helpdesk on AWS Bedrock covering **27 query types**, resolving email tickets with live order data and human handoff.",
         ],
       },
       {
-        name: "Internal Dashboard Redesign",
-        stack: ["React.js", "GitHub Spec Kit"],
+        name: "Customer & Retail Apps",
+        stack: ["React.js", "MediaPipe", "PWA", "AWS EC2"],
         points: [
-          "Redesigned the entire internal dashboard UI using GitHub Spec Kit (spec-driven development), aligning design and implementation through structured specs.",
-          "Introduced a unified theme system and reusable shared components, improving page load time by **30%**.",
+          "Engineered a selfie-based virtual try-on with React.js and MediaPipe (**478-point** face mesh), previewing **50 lipstick shades**, shipped on AWS EC2.",
+          "Launched a retailer rewards PWA for **400+ stores** with OTP login, tiered targets and payout export.",
         ],
       },
       {
-        name: "Backend & Cloud Optimization",
-        stack: ["Python", "Docker", "Redis", "AWS Lambda", "EC2"],
+        name: "Platform & Cloud",
+        stack: ["React.js", "AWS Lambda"],
         points: [
-          "Created **10+ Python microservices** containerized with Docker, decoupling business logic from the core platform to improve scalability and maintainability.",
-          "Introduced Redis caching in an internal warehouse and stock management dashboard used by the operations team, reducing redundant API calls and improving data load time by **20%** for real-time inventory tracking.",
-          "Migrated **5 services** from EC2 to **20+ AWS Lambda functions**, retiring **2 t3.medium instances** and optimizing the remaining instance types to reduce monthly infrastructure costs and idle compute.",
+          "Redesigned the internal analytics dashboard for **30%** faster page loads, added row-level access control, and migrated **5 services** to **20+ AWS Lambda functions**.",
         ],
       },
     ],
@@ -176,11 +166,10 @@ export const skillGroups = [
       "Java",
       "REST APIs",
       "GraphQL",
-      "Apollo Server",
       "JWT",
       "OAuth2",
       "Socket.io",
-      "Microservices Architecture",
+      "Microservices",
     ],
   },
   {
@@ -205,13 +194,12 @@ export const skillGroups = [
   {
     title: "Applied AI",
     skills: [
-      "LLM API Integration",
-      "RAG Pipelines",
+      "LLM APIs",
+      "RAG",
       "LangChain",
       "pgvector",
       "Prompt Engineering",
       "Claude Code (Spec-Driven Development)",
-      "AI Feature Development",
     ],
   },
 ];
@@ -222,9 +210,6 @@ export const profile = {
   // Set to e.g. "Open to new roles" to show an availability note in the hero
   availability: "",
   email: "nisarggandhi21@gmail.com",
-  // Shown as the quote in the homepage experience card
-  highlight:
-    "Built an AI chat assistant with RAG, LangChain and pgvector that answers ~100 product and support queries a day from 3 internal data sources.",
   wakatimeProfile: "https://wakatime.com/@nisarggandhi21",
   links: [
     { label: "GitHub", href: "https://github.com/nisarggandhi21" },

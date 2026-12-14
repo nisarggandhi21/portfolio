@@ -10,21 +10,15 @@ Built with [Next.js](https://nextjs.org) (App Router), TypeScript and Tailwind C
 | Route                    | What it shows                                                       |
 | ------------------------ | ------------------------------------------------------------------- |
 | `/`                      | Intro, about me (quick facts, education, WakaTime), latest articles |
+| `/work`                  | Full experience, skills, projects, recognition and education        |
 | `/blog`                  | All articles                                                        |
 | `/blog/[slug]`           | A single article (with its own link-preview image)                  |
 | `/feed.xml`              | RSS feed of the articles                                            |
-| `work.nisarg-gandhi.com` | Full experience, skills, projects, recognition and education        |
 
-The two domains work as separate sites from one codebase:
-
-- **Main site** (`app/(site)/`): home and blog, with its own header and footer.
-- **Work site** (`app/work/`): the experience page, with its own header and footer and no links
-  to the main site.
-
-`middleware.ts` serves the work page at the root of `work.nisarg-gandhi.com` and returns a 404
-for every other path there, and returns a 404 for `/work` on the main domain. Locally and in
-preview deployments the work page is at `/work`. The subdomain is added to the Vercel project
-under **Settings → Domains**.
+All pages share one header and footer (`app/(site)/layout.tsx`). The experience page used to
+live on `work.nisarg-gandhi.com`; `middleware.ts` now sends any request to that host to
+`/work` with a permanent (308) redirect, so old links keep working as long as the subdomain
+stays attached to the Vercel project under **Settings → Domains**.
 
 ### Link previews and search
 
@@ -36,7 +30,7 @@ under **Settings → Domains**.
   Open Graph and X always match.
 - **Structured data** (schema.org Person, ProfilePage and BlogPosting) helps search engines
   understand the pages.
-- `robots.txt` and `sitemap.xml` answer per domain: the work site lists only itself.
+- `robots.txt` and `sitemap.xml` list every page, `/work` included.
 
 ## Running locally
 

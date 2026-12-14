@@ -75,7 +75,7 @@ export default function WorkPage() {
           size="lg"
           label={`The work · ${workExperience.length} roles · ${experienceYears()}`}
           title="Where I've worked"
-          intro="From an AI chat assistant, virtual try-on and Python microservices at Sugar Cosmetics to React dashboards, GraphQL APIs and CI/CD pipelines at Withum: where I've worked, what I built and the results it delivered."
+          intro="From AI assistants, a customer-support helpdesk and a virtual try-on at Vellvette Lifestyle to React dashboards, GraphQL APIs and CI/CD pipelines at Withum: where I've worked, what I built and the results it delivered."
         />
 
         <div className="mt-14 space-y-8">

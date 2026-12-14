@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 import { education, profile } from "@/data";
 import { experienceYears } from "./experience";
-import { siteUrl, workUrl } from "./site";
+import { siteUrl } from "./site";
 
 export const siteDescription = () =>
   `Nisarg Gandhi is a Full Stack Developer in Mumbai with ${experienceYears()} of experience building scalable web applications with React.js, Next.js and Node.js.`;
@@ -66,7 +66,6 @@ export const personSchema = () => ({
   sameAs: [
     ...profile.links.map((link) => link.href),
     profile.wakatimeProfile,
-    workUrl,
   ],
 });
 

@@ -5,7 +5,7 @@ import { experienceYears } from "./experience";
 import { siteUrl } from "./site";
 
 export const siteDescription = () =>
-  `Nisarg Gandhi is a Full Stack Developer in Mumbai with ${experienceYears()} of experience building scalable web applications with React.js, Next.js and Node.js.`;
+  `Nisarg Gandhi is a Full Stack Developer in Mumbai with ${experienceYears()} of experience building scalable web applications with React.js, Next.js, Node.js and Python.`;
 
 export const blogDescription =
   "Articles by Nisarg Gandhi on AI agents, LLMs and spec-driven development.";

@@ -29,25 +29,25 @@ export const workExperience: Experience[] = [
     projects: [
       {
         name: "AI Products",
-        stack: ["LangChain", "Claude", "AWS Bedrock", "MySQL"],
+        stack: ["RAG", "LangChain", "Claude", "pgvector", "AWS Bedrock"],
         points: [
-          "Built an NL-to-SQL AI assistant with LangChain and Claude that answers business questions across **7 domains**, with a SQL guard enforcing read-only queries.",
-          "Built an AI customer-support helpdesk on AWS Bedrock covering **27 query types**, resolving email tickets with live order data and human handoff.",
+          "Built an AI-powered NL-to-SQL assistant using RAG, LangChain and Claude, with PostgreSQL and pgvector, enabling natural-language querying across **7 business domains** and **4 dashboards**.",
+          "Developed an AI-powered support helpdesk on AWS Bedrock (Claude) that answers customer queries using knowledge-base articles and live order data, covering **27 query types**.",
         ],
       },
       {
         name: "Customer & Retail Apps",
         stack: ["React.js", "MediaPipe", "PWA", "AWS EC2"],
         points: [
-          "Engineered a selfie-based virtual try-on with React.js and MediaPipe (**478-point** face mesh), previewing **50 lipstick shades**, shipped on AWS EC2.",
-          "Launched a retailer rewards PWA for **400+ stores** with OTP login, tiered targets and payout export.",
+          "Engineered a virtual try-on with React.js and MediaPipe Tasks Vision (**478-point** face mesh), letting shoppers preview **50 lipstick shades** across **3 product lines** from a selfie, shipped as a production app on AWS EC2.",
+          "Launched a retailer rewards PWA for **400+ stores** and **17 area sales managers** with OTP login, tiered targets, payout export and WhatsApp nudges.",
         ],
       },
       {
         name: "Platform & Cloud",
-        stack: ["React.js", "AWS Lambda"],
+        stack: ["React.js", "AWS Lambda", "GitHub Spec Kit"],
         points: [
-          "Redesigned the internal analytics dashboard for **30%** faster page loads, added row-level access control, and migrated **5 services** to **20+ AWS Lambda functions**.",
+          "Redesigned the internal analytics dashboard with GitHub Spec Kit and a shared theme for **30%** faster page loads, added row-level access control, and migrated **5 services** to **20+ AWS Lambda functions**.",
         ],
       },
     ],

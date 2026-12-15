@@ -56,7 +56,7 @@ export default async function Home() {
           </h1>
           <p className="mt-8 max-w-xl text-xl leading-relaxed text-muted">
             {experienceYears()} building scalable web applications and
-            microservices with React.js, Next.js and Node.js
+            microservices with React.js, Next.js, Node.js and Python
             {currentJob ? `, now at ${currentJob.company}` : ""}. Based in{" "}
             {profile.location}.
           </p>

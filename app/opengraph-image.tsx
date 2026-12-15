@@ -11,7 +11,7 @@ export default function OpengraphImage() {
     eyebrow: "Portfolio · Mumbai, India",
     title: "I'm Nisarg Gandhi,",
     accent: "full stack developer.",
-    subtitle: `${experienceYears()} building scalable web applications with React.js, Next.js and Node.js.`,
+    subtitle: `${experienceYears()} building scalable web applications with React.js, Next.js, Node.js and Python.`,
     footer: "nisarg-gandhi.com",
   });
 }
